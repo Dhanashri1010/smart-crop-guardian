@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disease Detection - Smart Crop Guardian</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-leaf"></i>
+                <span>Smart Crop Guardian</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="detect.html" class="active">Disease Detection</a></li>
+                <li><a href="weather.html">Weather Risk</a></li>
+                <li><a href="chatbot.html">AI Assistant</a></li>
+                <li><a href="analytics.html">Analytics</a></li>
+                <li id="auth-nav"><a href="login.html">Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container">
+            <h1>AI Disease Detection</h1>
+            <div class="detection-container">
+                <div class="upload-section">
+                    <div class="upload-area" id="uploadArea">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                        <p>Click or drag image here</p>
+                        <input type="file" id="imageInput" accept="image/*" hidden>
+                    </div>
+                    <div class="crop-select">
+                        <label for="cropType">Crop Type:</label>
+                        <select id="cropType">
+                            <option value="tomato">Tomato</option>
+                            <option value="potato">Potato</option>
+                            <option value="wheat">Wheat</option>
+                            <option value="rice">Rice</option>
+                            <option value="corn">Corn</option>
+                        </select>
+                    </div>
+                    <button id="detectBtn" class="btn btn-primary">Detect Disease</button>
+                </div>
+                <div class="results-section" id="resultsSection" style="display: none;">
+                    <h3>Detection Results</h3>
+                    <div class="result-card">
+                        <div class="result-item">
+                            <strong>Disease:</strong>
+                            <span id="diseaseName"></span>
+                        </div>
+                        <div class="result-item">
+                            <strong>Confidence:</strong>
+                            <span id="confidence"></span>
+                        </div>
+                        <div class="result-item">
+                            <strong>Risk Level:</strong>
+                            <span id="riskLevel"></span>
+                        </div>
+                        <div class="result-item">
+                            <strong>Solution:</strong>
+                            <p id="solution"></p>
+                        </div>
+                        <div class="recommendations">
+                            <strong>Recommendations:</strong>
+                            <ul id="recommendations"></ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

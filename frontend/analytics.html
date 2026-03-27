@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crop Analytics - Smart Crop Guardian</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-leaf"></i>
+                <span>Smart Crop Guardian</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="detect.html">Disease Detection</a></li>
+                <li><a href="weather.html">Weather Risk</a></li>
+                <li><a href="chatbot.html">AI Assistant</a></li>
+                <li><a href="analytics.html" class="active">Analytics</a></li>
+                <li id="auth-nav"><a href="login.html">Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container">
+            <h1>Crop Health Analytics</h1>
+            <div class="analytics-grid">
+                <div class="chart-card">
+                    <h3>Common Diseases Distribution</h3>
+                    <canvas id="diseaseChart"></canvas>
+                </div>
+                <div class="chart-card">
+                    <h3>Risk Level Trends</h3>
+                    <canvas id="riskChart"></canvas>
+                </div>
+                <div class="chart-card">
+                    <h3>Monthly Disease Incidents</h3>
+                    <canvas id="monthlyChart"></canvas>
+                </div>
+                <div class="stats-card">
+                    <h3>Key Insights</h3>
+                    <div class="insight-list">
+                        <div class="insight-item">
+                            <i class="fas fa-chart-line"></i>
+                            <p>Leaf Blight cases increased by 15% this month</p>
+                        </div>
+                        <div class="insight-item">
+                            <i class="fas fa-tint"></i>
+                            <p>High humidity areas show 40% more fungal diseases</p>
+                        </div>
+                        <div class="insight-item">
+                            <i class="fas fa-calendar"></i>
+                            <p>Peak disease season: July-September</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/charts.js"></script>
+</body>
+</html>
